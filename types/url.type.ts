@@ -1,4 +1,4 @@
-import { minLength, z } from "zod";
+import { z } from "zod";
 import { DataResponse } from "./responses/data-response.type";
 
 // /api/urls
