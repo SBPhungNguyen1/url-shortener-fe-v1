@@ -167,6 +167,13 @@ Set both `NEXT_PUBLIC_*` variables in your hosting environment before building.
 
 ![alt text](screenshots/image-1.png)
 
+## Related Repositories
+
+| Repository                                                                | Description             |
+| ------------------------------------------------------------------------- | ----------------------- |
+| [BonLink Frontend](https://github.com/SBPhungNguyen1/url-shortener-fe-v1) | Next.js web application |
+| [BonLink Backend](https://github.com/SBPhungNguyen1/url-shortener-be-v1)  | NestJS REST API         |
+
 ---
 
 <p align="center"><em>Short links, long reach — made with care by BonKP.</em></p>
