@@ -44,7 +44,7 @@ const API = process.env.NEXT_PUBLIC_API_URL ?? "";
 const API_HOST = API.replace(/^https?:\/\//, "").replace(/\/$/, "");
 
 const inputClassName =
-  "h-11 rounded-lg bg-background shadow-none transition-colors focus-visible:ring-2 focus-visible:ring-ring/20";
+  "h-11 rounded-lg bg-field text-sm md:text-md shadow-none transition-colors focus-visible:ring-2 focus-visible:ring-ring/20";
 
 // Generic messages produced by the API client (not by the backend).
 // Backend errors are passed through unchanged.
@@ -223,11 +223,11 @@ export function ShortenForm() {
                 </Label>
 
                 <div
-                  className={`flex overflow-hidden rounded-lg border bg-background transition-colors focus-within:border-ring focus-within:ring-2 focus-within:ring-ring/20 ${
+                  className={`flex overflow-hidden rounded-lg border bg-field transition-colors focus-within:border-ring focus-within:ring-2 focus-within:ring-ring/20 ${
                     errors.alias ? "border-destructive" : "border-input"
                   }`}
                 >
-                  <span className="flex max-w-[45%] shrink-0 items-center overflow-hidden border-r bg-muted px-3 text-xs text-ellipsis whitespace-nowrap text-muted-foreground">
+                  <span className="flex max-w-[75%] shrink-0 items-center overflow-hidden border-r bg-muted px-3 text-xs text-ellipsis whitespace-nowrap text-muted-foreground">
                     {API_HOST}/
                   </span>
 
@@ -239,7 +239,7 @@ export function ShortenForm() {
                     aria-describedby={
                       errors.alias ? "alias-error" : "alias-hint"
                     }
-                    className="h-11 min-w-0 rounded-none border-0 bg-transparent shadow-none focus-visible:ring-0"
+                    className="h-11 min-w-0 rounded-none border-0 bg-transparent shadow-none focus-visible:ring-0 text-sm md:text-md"
                     {...register("alias")}
                   />
                 </div>
